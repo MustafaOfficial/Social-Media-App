@@ -1,0 +1,28 @@
+.main-container {
+  display: flex;
+  flex-direction: row;
+  background-color: gray;
+}
+
+.content {
+  flex-grow: 1;
+}
+/* .header {
+  width: 100%;
+} */
+
+.creatpost {
+  margin: 20px;
+}
+
+.card.postcard {
+  background-color: rgb(22, 21, 21);
+  color: white;
+  margin: 10px;
+}
+
+/* Custom sidebar styles are now in components/Sidebar.css */
+
+.postContainer {
+  display: flex !important;
+  flex-wrap: wrap;}
